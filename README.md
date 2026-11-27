@@ -2,7 +2,7 @@
 
 基于 three.js 的纯静态网页（three.js r170 已放在 `lib/`，不依赖外网）。
 
-在线演示：<https://www.eldenlord.com.cn/projects/flow-tunnel/>
+在线演示：<https://puresaviour.github.io/projects/web-wind-tunnel/>
 
 ## 运行
 
